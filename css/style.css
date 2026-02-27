@@ -1,0 +1,76 @@
+
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  color: var(--text);
+  background: #fff;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem 4rem;
+}
+
+.logo {
+  font-size: 2rem;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #c1121f;
+}
+
+nav a {
+  margin-left: 1.5rem;
+  text-decoration: none;
+  color: #1f2937;
+  font-size: 0.95rem;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* Main */
+main {
+  padding: 0 4rem 4rem;
+  max-width: 1100px;
+  margin: auto;
+}
+
+h1 {
+  margin-bottom: 1.5rem;
+  font-size: 2rem;
+}
+
+/* Categories grid */
+.categories {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+
+.card {
+  background: var(--gray);
+  padding: 2rem;
+  text-align: center;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.card:hover {
+  background: #d1d5db;
+}
+
+/* Footer text (eksempel) */
+.example {
+  margin-top: 4rem;
+  color: #6b7280;
+  font-size: 0.9rem;
+}
